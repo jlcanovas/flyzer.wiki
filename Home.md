@@ -1,0 +1,7 @@
+Welcome to the flyzer wiki!
+
+He you will find some useful documentation about the installation and usage of the tool. 
+
+1. Installation
+
+

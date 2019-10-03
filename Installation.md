@@ -1,5 +1,7 @@
 _flyzer_ is currently under heavy development and has not been released yet as an official public Google Chrome extension. To install the extension you will have to activate the developer mode of Google Chrome and link to the code repository of the tool. 
 
+Although you can also download the code as ZIP (see [releases](https://github.com/jlcanovas/flyzer/releases)) we recommend you to clone the repository so in the future you will just have to pull new changes to get the last updates.
+
 The following steps will guide you along this process:
 
 0. Clone the _flyzer_ repository. If you use command-line git, the following command will do this
